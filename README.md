@@ -23,7 +23,7 @@ I am an ICT student interested in programming, web development, networking, and 
 - 💻 Interested in Programming and Web Development
 - 🌐 Learning and building web applications
 - 📱 Interested in Mobile Application Development
-- 🌐 Studying Computer Networking (CCNA & CCNP)
+- 🌐 Learning Computer Networking (CCNA & CCNP)
 - 🗄️ Interested in Database Management
 - 🚀 Working on practical projects
 - 💡 Passionate about technology and problem-solving
@@ -44,13 +44,13 @@ I am an ICT student interested in programming, web development, networking, and 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,django,dotnet" />
 </p>
 
-- ASP.NET
 - Django
+- ASP.NET
 
 ### 📱 Mobile Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=flutter" />
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
 </p>
 
 - Flutter
@@ -69,13 +69,14 @@ I am an ICT student interested in programming, web development, networking, and 
 
 ### 🌐 Networking
 
-- CCNA (Cisco Certified Network Associate)
-- CCNP (Cisco Certified Network Professional)
-- Network Configuration
+- CCNA – Cisco Certified Network Associate
+- CCNP – Cisco Certified Network Professional
 - Routing and Switching
+- Network Configuration
 - Cisco Packet Tracer
+- Network Fundamentals
 
-### ⚙️ Tools
+### ⚙️ Tools & Platforms
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
@@ -88,7 +89,7 @@ I am an ICT student interested in programming, web development, networking, and 
 - Programming Fundamentals
 - Problem Solving
 - Web Application Development
-- Network Fundamentals
+- Networking Fundamentals
 
 ---
 
@@ -117,9 +118,9 @@ A clinic management system developed using Django to manage doctors, patients, a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Huda-saed&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-stats-extended.vercel.app/api?username=Huda-saed&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huda-saed&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Huda-saed&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
 </div>
 
@@ -130,10 +131,10 @@ A clinic management system developed using Django to manage doctors, patients, a
 - 🎯 Improve my ICT and programming knowledge
 - 💻 Build useful applications
 - 🌐 Develop my web development skills
-- 📱 Learn and build mobile applications using Flutter
-- 🗄️ Improve my database skills, including Oracle
+- 📱 Improve my Flutter development skills
+- 🗄️ Improve my database skills, especially Oracle
 - 🌐 Strengthen my networking knowledge through CCNA and CCNP studies
-- 📚 Learn more about technology
+- 📚 Learn more about new technologies
 - 🌍 Participate in technology projects
 
 ---
