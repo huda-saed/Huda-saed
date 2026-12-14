@@ -4,7 +4,7 @@
 
 ### ICT Student | Programming & Web Development Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+My+GitHub+Profile!;Python+%7C+PHP+%7C+C%23+%7C+C%2B%2B;Django+%7C+ASP.NET+%7C+Flutter;HTML+%7C+CSS+%7C+JavaScript;CCNA+%7C+CCNP+%7C+Oracle" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+My+GitHub+Profile!;JavaScript+%7C+Java+%7C+Python+%7C+PHP;React+%7C+Node.js+%7C+Django;Flutter+%7C+Dart+%7C+MongoDB;CCNA+%7C+CCNP+%7C+Oracle" />
 
 **Technology · Creativity · Continuous Learning**
 
@@ -32,40 +32,39 @@ I am an ICT student interested in programming, web development, networking, and 
 
 ## 🛠️ Skills & Technologies
 
+### 💻 Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,php,java,python,django,flutter,dart,oracle" />
+
+</div>
+
 ### 💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,php,cs,cpp,js" />
-</p>
+- JavaScript
+- Java
+- Python
+- PHP
 
 ### 🌐 Web Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,django,dotnet" />
-</p>
-
+- React
+- Node.js
 - Django
-- ASP.NET
+- HTML
+- CSS
+- Bootstrap
 
 ### 📱 Mobile Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=flutter,dart" />
-</p>
 
 - Flutter
 - Dart
 
 ### 🗄️ Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,oracle" />
-</p>
-
-- MySQL
-- SQLite
+- MongoDB
 - Oracle Database
-- Microsoft SQL Server
 
 ### 🌐 Networking
 
@@ -78,9 +77,11 @@ I am an ICT student interested in programming, web development, networking, and 
 
 ### ⚙️ Tools & Platforms
 
-<p>
+<div align="center">
+
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
-</p>
+
+</div>
 
 ### 📚 Concepts
 
@@ -132,7 +133,7 @@ A clinic management system developed using Django to manage doctors, patients, a
 - 💻 Build useful applications
 - 🌐 Develop my web development skills
 - 📱 Improve my Flutter development skills
-- 🗄️ Improve my database skills, especially Oracle
+- 🗄️ Improve my database skills, especially Oracle and MongoDB
 - 🌐 Strengthen my networking knowledge through CCNA and CCNP studies
 - 📚 Learn more about new technologies
 - 🌍 Participate in technology projects
