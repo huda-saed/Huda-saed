@@ -1,10 +1,11 @@
- <div align="center">
+
+<div align="center">
 
 # Huda Saed Osman 👋
 
 ### ICT Student | Programming & Web Development Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+My+GitHub+Profile!;JavaScript+%7C+Java+%7C+Python+%7C+PHP;React+%7C+Node.js+%7C+Django;Flutter+%7C+Dart+%7C+MongoDB;CCNA+%7C+CCNP+%7C+Oracle" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+My+GitHub+Profile!;ICT+Student;Technology+Enthusiast;Always+Learning+and+Growing;Building+My+Future+Through+Technology" />
 
 **Technology · Creativity · Continuous Learning**
 
@@ -23,7 +24,7 @@ I am an ICT student interested in programming, web development, networking, and 
 - 💻 Interested in Programming and Web Development
 - 🌐 Learning and building web applications
 - 📱 Interested in Mobile Application Development
-- 🌐 Learning Computer Networking (CCNA & CCNP)
+- 🌐 Learning Computer Networking
 - 🗄️ Interested in Database Management
 - 🚀 Working on practical projects
 - 💡 Passionate about technology and problem-solving
@@ -134,7 +135,7 @@ A clinic management system developed using Django to manage doctors, patients, a
 - 🌐 Develop my web development skills
 - 📱 Improve my Flutter development skills
 - 🗄️ Improve my database skills, especially Oracle and MongoDB
-- 🌐 Strengthen my networking knowledge through CCNA and CCNP studies
+- 🌐 Strengthen my networking knowledge
 - 📚 Learn more about new technologies
 - 🌍 Participate in technology projects
 
