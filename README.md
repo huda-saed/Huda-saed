@@ -1,18 +1,24 @@
+# 👋 Hi, I'm Huda Saed Osman
 
 <div align="center">
 
-# Huda Saed Osman 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=ICT+Student;Software+Development+Enthusiast;Web+%26+Mobile+Developer;Database+%26+Networking+Enthusiast;Always+Learning+and+Building!" alt="Typing SVG" />
 
-### ICT Student | Programming & Web Development Enthusiast
+### ICT Student | Software Developer | Technology Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+My+GitHub+Profile!;ICT+Student;Technology+Enthusiast;Always+Learning+and+Growing;Building+My+Future+Through+Technology" />
+**Building Skills. Creating Solutions. Exploring Technology.**
 
-**Technology · Creativity · Continuous Learning**
-
-I am an ICT student interested in programming, web development, networking, and database management. I enjoy learning new technologies and building practical projects.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Huda--saed-black?style=for-the-badge&logo=github)](https://github.com/Huda-saed)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mssdahabozaeth@gmail.com)
+<p>
+  <a href="https://github.com/Huda-saed">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:mssdahabozaeth@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
@@ -20,78 +26,105 @@ I am an ICT student interested in programming, web development, networking, and 
 
 ## 👩‍💻 About Me
 
+Hello! I'm **Huda Saed Osman**, an ICT student passionate about technology, software development, and problem-solving.
+
+I enjoy exploring new technologies, developing practical applications, and continuously improving my technical skills.
+
 - 🎓 ICT Student
-- 💻 Interested in Programming and Web Development
-- 🌐 Learning and building web applications
-- 📱 Interested in Mobile Application Development
-- 🌐 Learning Computer Networking
-- 🗄️ Interested in Database Management
-- 🚀 Working on practical projects
-- 💡 Passionate about technology and problem-solving
+- 💻 Interested in Software and Web Development
+- 🌐 Building dynamic web applications
+- 📱 Exploring Mobile Application Development
+- 🗄️ Learning Database Design and Management
+- 🌍 Interested in Computer Networking
+- 🚀 Developing real-world projects
+- 📚 Always learning and improving my skills
 
 ---
 
-## 🛠️ Skills & Technologies
-
-### 💻 Technical Skills
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,php,java,python,django,flutter,dart,oracle" />
-
-</div>
+## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
-- JavaScript
-- Java
-- Python
-- PHP
+<div align="center">
+
+<a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" width="50" alt="Python" /></a>
+<a href="https://www.java.com/" target="_blank"><img src="https://skillicons.dev/icons?i=java" width="50" alt="Java" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://skillicons.dev/icons?i=js" width="50" alt="JavaScript" /></a>
+<a href="https://www.php.net/" target="_blank"><img src="https://skillicons.dev/icons?i=php" width="50" alt="PHP" /></a>
+<a href="https://isocpp.org/" target="_blank"><img src="https://skillicons.dev/icons?i=cpp" width="50" alt="C++" /></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://skillicons.dev/icons?i=cs" width="50" alt="C#" /></a>
+
+</div>
 
 ### 🌐 Web Development
 
-- React
-- Node.js
-- Django
-- HTML
-- CSS
-- Bootstrap
+<div align="center">
 
-### 📱 Mobile Development
+<a href="https://html.spec.whatwg.org/" target="_blank"><img src="https://skillicons.dev/icons?i=html" width="50" alt="HTML5" /></a>
+<a href="https://www.w3.org/Style/CSS/" target="_blank"><img src="https://skillicons.dev/icons?i=css" width="50" alt="CSS3" /></a>
+<a href="https://getbootstrap.com/" target="_blank"><img src="https://skillicons.dev/icons?i=bootstrap" width="50" alt="Bootstrap" /></a>
+<a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react" width="50" alt="React" /></a>
+<a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" width="50" alt="Node.js" /></a>
+<a href="https://www.djangoproject.com/" target="_blank"><img src="https://skillicons.dev/icons?i=django" width="50" alt="Django" /></a>
 
-- Flutter
-- Dart
+</div>
+
+### 📱 Mobile Application Development
+
+<div align="center">
+
+<a href="https://flutter.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=flutter" width="50" alt="Flutter" /></a>
+<a href="https://dart.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=dart" width="50" alt="Dart" /></a>
+<a href="https://developer.android.com/" target="_blank"><img src="https://skillicons.dev/icons?i=androidstudio" width="50" alt="Android Studio" /></a>
+
+</div>
 
 ### 🗄️ Databases
 
-- MongoDB
-- Oracle Database
+<div align="center">
+
+<a href="https://www.oracle.com/database/" target="_blank"><img src="https://skillicons.dev/icons?i=oracle" width="50" alt="Oracle Database" /></a>
+<a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb" width="50" alt="MongoDB" /></a>
+<a href="https://www.sqlite.org/" target="_blank"><img src="https://skillicons.dev/icons?i=sqlite" width="50" alt="SQLite" /></a>
+
+</div>
 
 ### 🌐 Networking
 
-- CCNA – Cisco Certified Network Associate
-- CCNP – Cisco Certified Network Professional
+<div align="center">
+
+<a href="https://www.cisco.com/" target="_blank">
+<img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+</a>
+<a href="https://www.netacad.com/" target="_blank">
+<img src="https://img.shields.io/badge/CCNA-005073?style=for-the-badge&logo=cisco&logoColor=white" />
+</a>
+<a href="https://www.cisco.com/" target="_blank">
+<img src="https://img.shields.io/badge/CCNP-003B70?style=for-the-badge&logo=cisco&logoColor=white" />
+</a>
+
+</div>
+
 - Routing and Switching
-- Network Configuration
+- VLAN Configuration
+- Inter-VLAN Routing
+- DHCP and DNS
+- EtherChannel
+- Network Security Fundamentals
 - Cisco Packet Tracer
-- Network Fundamentals
 
 ### ⚙️ Tools & Platforms
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+<a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" width="50" alt="VS Code" /></a>
+<a href="https://visualstudio.microsoft.com/" target="_blank"><img src="https://skillicons.dev/icons?i=visualstudio" width="50" alt="Visual Studio" /></a>
+<a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" width="50" alt="Git" /></a>
+<a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="50" alt="GitHub" /></a>
+<a href="https://www.linux.org/" target="_blank"><img src="https://skillicons.dev/icons?i=linux" width="50" alt="Linux" /></a>
+<a href="https://www.figma.com/" target="_blank"><img src="https://skillicons.dev/icons?i=figma" width="50" alt="Figma" /></a>
 
 </div>
-
-### 📚 Concepts
-
-- Object-Oriented Programming (OOP)
-- Database Management
-- Programming Fundamentals
-- Problem Solving
-- Web Application Development
-- Networking Fundamentals
 
 ---
 
@@ -99,20 +132,21 @@ I am an ICT student interested in programming, web development, networking, and 
 
 ### 🏥 NasiyeClinic – Clinic Management System
 
-A clinic management system developed using Django to manage doctors, patients, and appointments.
+A web-based clinic management application developed using Django to simplify clinic operations and organize healthcare information.
 
-**Technologies:** Python · Django · SQLite · HTML · CSS · Bootstrap 5
+**Technologies Used:**
 
-**Features:**
+`Python` `Django` `SQLite` `HTML` `CSS` `Bootstrap 5`
 
+**Key Features:**
 - 👨‍⚕️ Doctor Management
 - 🧑‍🤝‍🧑 Patient Management
 - 📅 Appointment Management
 - 📊 Dashboard
 - 🔐 User Authentication
-- 🛠️ Admin Panel
+- ⚙️ Admin Panel
 
-🔗 [View Project on GitHub](https://github.com/Huda-saed/nasiyeclinic-django-project11)
+🔗 **[Explore NasiyeClinic on GitHub](https://github.com/Huda-saed/nasiyeclinic-django-project11)**
 
 ---
 
@@ -120,47 +154,50 @@ A clinic management system developed using Django to manage doctors, patients, a
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Huda-saed&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Huda-saed&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Huda-saed&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huda-saed&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-</div>
-
----
-
-## 🎯 My Goals
-
-- 🎯 Improve my ICT and programming knowledge
-- 💻 Build useful applications
-- 🌐 Develop my web development skills
-- 📱 Improve my Flutter development skills
-- 🗄️ Improve my database skills, especially Oracle and MongoDB
-- 🌐 Strengthen my networking knowledge
-- 📚 Learn more about new technologies
-- 🌍 Participate in technology projects
-
----
-
-## 📬 Contact Me
-
-<div align="center">
-
-📧 **Email**
-
-[mssdahabozaeth@gmail.com](mailto:mssdahabozaeth@gmail.com)
-
-🐙 **GitHub**
-
-[@Huda-saed](https://github.com/Huda-saed)
+<img width="90%" src="https://streak-stats.demolab.com?user=Huda-saed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
 
+## 🎯 Current Goals
+
+- 🚀 Become a skilled software developer
+- 💻 Build professional web applications
+- 📱 Develop mobile applications using Flutter
+- 🗄️ Improve Oracle and MongoDB database skills
+- 🌐 Strengthen networking knowledge
+- 🧠 Improve problem-solving and programming skills
+- 🌍 Contribute to meaningful technology projects
+
+---
+
+## 📬 Let's Connect!
+
 <div align="center">
 
-**"Learning never stops. Keep building, keep growing."**
+<a href="mailto:mssdahabozaeth@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-⭐ Thank you for visiting my profile!
+<a href="https://github.com/Huda-saed">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💫 "Learning never stops. Keep building, keep growing."
+
+⭐ **Thank you for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" width="100%" />
 
 </div>
